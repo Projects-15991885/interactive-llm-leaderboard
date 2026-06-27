@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gpt4o",
+    "name": "GPT-4o",
+    "org": "OpenAI",
+    "color": "#10a37f",
+    "scores": {
+      "reasoning": 88,
+      "coding": 90,
+      "safety": 82,
+      "creativity": 85,
+      "multilingual": 87,
+      "factuality": 86
+    },
+    "benchmarks": {
+      "MMLU": 88.7,
+      "HumanEval": 90.2,
+      "TruthfulQA": 78.0,
+      "HellaSwag": 95.3,
+      "GSM8K": 92.0
+    }
+  },
+  {
+    "id": "claude35",
+    "name": "Claude 3.5",
+    "org": "Anthropic",
+    "color": "#cc785c",
+    "scores": {
+      "reasoning": 90,
+      "coding": 92,
+      "safety": 91,
+      "creativity": 88,
+      "multilingual": 82,
+      "factuality": 89
+    },
+    "benchmarks": {
+      "MMLU": 90.4,
+      "HumanEval": 92.0,
+      "TruthfulQA": 81.0,
+      "HellaSwag": 95.0,
+      "GSM8K": 95.0
+    }
+  },
+  {
+    "id": "gemini15",
+    "name": "Gemini 1.5",
+    "org": "Google",
+    "color": "#4285f4",
+    "scores": {
+      "reasoning": 86,
+      "coding": 84,
+      "safety": 85,
+      "creativity": 83,
+      "multilingual": 90,
+      "factuality": 85
+    },
+    "benchmarks": {
+      "MMLU": 85.9,
+      "HumanEval": 84.1,
+      "TruthfulQA": 76.0,
+      "HellaSwag": 94.0,
+      "GSM8K": 91.0
+    }
+  },
+  {
+    "id": "llama3",
+    "name": "LLaMA 3.1 70B",
+    "org": "Meta",
+    "color": "#0064e0",
+    "scores": {
+      "reasoning": 80,
+      "coding": 78,
+      "safety": 74,
+      "creativity": 79,
+      "multilingual": 76,
+      "factuality": 78
+    },
+    "benchmarks": {
+      "MMLU": 83.6,
+      "HumanEval": 80.5,
+      "TruthfulQA": 70.0,
+      "HellaSwag": 92.0,
+      "GSM8K": 88.0
+    }
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral Large",
+    "org": "Mistral AI",
+    "color": "#ff7000",
+    "scores": {
+      "reasoning": 81,
+      "coding": 80,
+      "safety": 72,
+      "creativity": 78,
+      "multilingual": 84,
+      "factuality": 79
+    },
+    "benchmarks": {
+      "MMLU": 81.2,
+      "HumanEval": 80.0,
+      "TruthfulQA": 68.0,
+      "HellaSwag": 91.0,
+      "GSM8K": 86.0
+    }
+  },
+  {
+    "id": "gemma",
+    "name": "Gemma 2 27B",
+    "org": "Google DeepMind",
+    "color": "#34a853",
+    "scores": {
+      "reasoning": 75,
+      "coding": 74,
+      "safety": 80,
+      "creativity": 73,
+      "multilingual": 72,
+      "factuality": 76
+    },
+    "benchmarks": {
+      "MMLU": 75.2,
+      "HumanEval": 74.0,
+      "TruthfulQA": 72.0,
+      "HellaSwag": 89.0,
+      "GSM8K": 80.0
+    }
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen 2.5 72B",
+    "org": "Alibaba",
+    "color": "#7b61ff",
+    "scores": {
+      "reasoning": 83,
+      "coding": 86,
+      "safety": 70,
+      "creativity": 76,
+      "multilingual": 88,
+      "factuality": 80
+    },
+    "benchmarks": {
+      "MMLU": 84.3,
+      "HumanEval": 86.0,
+      "TruthfulQA": 66.0,
+      "HellaSwag": 91.5,
+      "GSM8K": 89.0
+    }
+  }
+]
